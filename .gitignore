@@ -220,6 +220,11 @@ marimo/_lsp/
 __marimo__/
 
 # Streamlit
-.streamlit/secrets.toml
+.streamlit/secrets.
+
 # database niet in git
 *.db
+
+#gegenereerde rapporten
+*.csv
+
