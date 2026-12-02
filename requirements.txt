@@ -1,0 +1,5 @@
+backports-datetime-fromisoformat==2.0.3
+environs==14.4.0
+marshmallow==4.0.1
+python-dotenv==1.2.1
+typing_extensions==4.16.0
